@@ -1,2 +1,2 @@
 # WordPress-Scripts
-customs script used in wordpress
+custom scripts used in wordpress
